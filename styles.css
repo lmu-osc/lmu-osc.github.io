@@ -55,7 +55,6 @@ ul#quarto-sidebar-section-1.collapse.list-unstyled.sidebar-section.depth1.show >
   top: 0;
   z-index: 1000;
   box-shadow: 0 2px 12px rgba(44, 134, 75, 0.08);
-  background: var(--osc-accent);
   color: var(--osc-bg)!important;
   transition: background 0.3s;
 }

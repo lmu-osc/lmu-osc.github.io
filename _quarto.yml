@@ -5,10 +5,8 @@ project:
     - "**/assets/**"
     - "**/images/**"
 
-
 profile:
   default: github
-
 
 metadata-files:
   - _announcements.yml
@@ -20,7 +18,6 @@ website:
   page-navigation: false
   repo-url: https://github.com/lmu-osc/lmu-osc.github.io
   llms-txt: true
-
 
   navbar:
     title: false
@@ -38,7 +35,7 @@ website:
         text: About
       - text: People
         icon: people
-        menu: 
+        menu:
           - people/management.qmd
           - text: Staff
             href: people/staff.qmd
@@ -68,9 +65,7 @@ website:
     right:
       - icon: search
         aria-label: "Search"
-    
-  
-      
+
   sidebar:
     - id: training
       # style and background inherited by other sidebars
@@ -78,36 +73,36 @@ website:
       background: light
       collapse-level: 3
       title: "Training"
-      contents: 
+      contents:
         - section: "Training Tracks"
           href: training/index.qmd
           contents:
             - section: "Self-Learning Catalog"
-              href: training/self-learning.qmd 
+              href: training/self-learning.qmd
               contents:
                 - text: "Principles"
                   href: training/principles/index.qmd
-                  contents: 
+                  contents:
                     - auto: "training/principles/*.qmd"
                     - training/principles/principles-tutorials.yaml
                 - text: "Study Planning"
                   href: training/study-planning/index.qmd
-                  contents: 
+                  contents:
                     - auto: "training/study-planning/*.qmd"
                     - training/study-planning/study-planning-tutorials.yaml
                 - text: "Data Management"
                   href: training/data-management/index.qmd
-                  contents: 
+                  contents:
                     - auto: "training/data-management/*.qmd"
                     - training/data-management/data-management-tutorials.yaml
                 - text: "Reproducible Processes"
                   href: training/reproducible-processes/index.qmd
-                  contents: 
+                  contents:
                     - auto: "training/reproducible-processes/*.qmd"
                     - training/reproducible-processes/reproducible-processes-tutorials.yaml
                 - text: "Publishing Outputs"
                   href: training/publishing-outputs/index.qmd
-                  contents: 
+                  contents:
                     - auto: "training/publishing-outputs/*.qmd"
                     - training/publishing-outputs/publishing-outputs-tutorials.yaml
             - section: "Research Cycle Handbook"
@@ -123,16 +118,16 @@ website:
                   href: training/research-cycle-handbook/04-preserve-and-share.qmd
             - text: "Educator Toolkit"
               href: training/educator-toolkit.qmd
-        
+
     - id: partners
       collapse-level: 3
       title: "Partners"
-      contents: 
+      contents:
         - section: "Partners"
           href: partners/index.qmd
           contents:
             - section: "Institutional Members"
-              href: partners/institutional-members.qmd 
+              href: partners/institutional-members.qmd
               contents:
                 - text: Funding Members
                   href: partners/funding-institutional-members.qmd
@@ -154,29 +149,29 @@ website:
                 - text: "Munich RSE"
                   href: partners/local-os-initiatives/munich-rse.qmd
             - text: "Other LMU Support Services"
-              href: partners/other-lmu-support-services.qmd 
+              href: partners/other-lmu-support-services.qmd
             - text: "External Partners"
-              href: partners/external-partners.qmd 
+              href: partners/external-partners.qmd
             - text: "Funders"
               href: partners/funders.qmd
 
     - id: people
       collapse-level: 1
       title: "People"
-      contents: 
+      contents:
         - section: "People"
           href: people/index.qmd
           contents:
             - text: "Management"
               href: people/management.qmd
             - text: "Staff & Research Assistants"
-              href: people/staff.qmd 
+              href: people/staff.qmd
             - text: "Scientific Board"
-              href: people/scientific-board.qmd 
+              href: people/scientific-board.qmd
             - text: "Advisors"
-              href: people/advisors.qmd 
+              href: people/advisors.qmd
             - text: "Members"
-              href: people/members.qmd 
+              href: people/members.qmd
             - text: "Fellows"
               href: people/fellows.qmd
 
@@ -186,24 +181,23 @@ website:
         - section: "News"
           href: news/index.qmd
           contents:
-            - auto: "news/news/*.qmd" 
-    
+            - auto: "news/news/*.qmd"
+
     - id: events
       title: "Events"
       contents:
         - section: "Events"
           href: events/index.qmd
           contents:
-            - auto: "events/events/*.qmd" 
-
+            - auto: "events/events/*.qmd"
 
 format:
   html:
-    link-external-newwindow: true 
+    link-external-newwindow: true
     theme:
       - cosmo
       - lmu-osc-custom.scss
-    css: 
+    css:
       - https://raw.githubusercontent.com/lmu-osc/branding-resources/refs/heads/main/styles.css
       - /assets/bootstrap-5.3.8-dist/css/bootstrap.min.css
       - assets/fontawesome-free-7.1.0-web/css/all.min.css
@@ -214,7 +208,3 @@ format:
       - file: matomo-analytics.html
     include-after-body:
       - file: footer/footer.html
-      
-
-
-
