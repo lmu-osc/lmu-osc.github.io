@@ -4,7 +4,9 @@ The LMU Open Science Initiative in Psychology (OSIP) aims to promote Open Scienc
 
 ![OSIP logo](images/osip.png)
 
-OSIP was active from July 2015 to July 2024. Any interested parties wanting support to revive it or support for a one-off event can contact the LMU Open Science Center coordinator, [Dr. Malika Ihle](mailto:malika.ihle@lmu.de)
+> **NOTE:**
+>
+> OSIP was active from July 2015 to July 2024. Any interested parties wanting support to revive it or support for a one-off event can contact the LMU Open Science Center coordinator, [Dr. Malika Ihle](mailto:malika.ihle@lmu.de)
 
 #### Resources
 

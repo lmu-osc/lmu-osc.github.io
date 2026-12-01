@@ -10,7 +10,9 @@ Founded in December 2019, the interdisciplinary journal club "ReproducibiliTea" 
 
 ![ReproducibiliTea logo](images/reproducibilitea_logo1.jpeg)
 
-The ReproducibiliTea Journal Club was active from December 2019 to July 2024. Any interested parties wanting support to revive it or support for a one-off event can contact the LMU Open Science Center coordinator, [Dr. Malika Ihle](mailto:malika.ihle@lmu.de)
+> **NOTE:**
+>
+> The ReproducibiliTea Journal Club was active from December 2019 to July 2024. Any interested parties wanting support to revive it or support for a one-off event can contact the LMU Open Science Center coordinator, [Dr. Malika Ihle](mailto:malika.ihle@lmu.de)
 
 #### Past Organizers
 

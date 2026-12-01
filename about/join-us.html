@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Join Us – LMU Open Science Center</title>
+<title>Becoming a member – LMU Open Science Center</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -47,7 +47,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-1452d8fa27cbc9bcfb502d02b9f52248.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-fdd5c4fd864c82bfd8cc757d8c094d6a.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -109,10 +109,10 @@ if (location.hostname !== 'localhost' && location.hostname !== '127.0.0.1') {
 <link rel="stylesheet" href="../assets/fontawesome-free-7.1.0-web/css/all.min.css">
 <link rel="stylesheet" href="../styles.css">
 <link rel="stylesheet" href="../footer/footer-style.css">
-<link rel="stylesheet" href="../custom-navbar.css">
+<link rel="stylesheet" href="about.css">
 </head>
 
-<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+<body class="nav-fixed about-detail-page about-join-page quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -233,7 +233,7 @@ if (location.hostname !== 'localhost' && location.hostname !== '127.0.0.1') {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Join Us</h1>
+<h1 class="title">Becoming a member</h1>
 </div>
 
 
@@ -250,201 +250,11 @@ if (location.hostname !== 'localhost' && location.hostname !== '127.0.0.1') {
 </header>
 
 
-<style>
-  /* css styles */
-:root {
-    --primary-color: #00883A;
-    --primary-light: rgba(43, 134, 75, 0.55);
-    --text-dark: #333333;
-    --text-light: #ffffff;
-    --osc-white: #ffffff;
-    --text-light:#5f5f5f;
-    --card-shadow: 0 4px 16px rgba(135, 171, 146, 0.08);
-  }
-  
-#quarto-content.page-columns main.column-page{
-    margin:0 auto;
-    max-width: 1200px;
-    padding: 2rem;
-    width:100%;
-    /*background-color: #f9fcf9;*/
-}
-
-
-.joinus-container{
-    padding: 2rem;
-    display: flex;
-    flex-direction: column;
-    width: 100%;
-    margin-bottom: 1rem;
-    background-color:var(--osc-white);
-}
-.joinus-container h3{
-  color: var(--primary-color);
-  margin-top: 0;
-  font-size: 1.2rem;
-  padding-top:1rem;
-}
-
-.joinus-title h3{
-    font-size: 2.3rem;
-    font-weight: 900;
-    line-height: 1.5;
-    color:var(--primary-color);
-    margin-top:1.3rem;
-}
-
-.joinus-container p,
-.joinus-container li {
-    text-align: justify;
-    font-size: 1rem;
-    line-height: 1.85;
-    font-weight:400;
-    color: var(--text-light);
-}
-.joinus-container p{
-    margin-top: 1rem;
-}
-.joinus-container h4{
-  font-size: 1.7rem;
-  font-weight: 800;
-  line-height: 1.5;
-  color:var(--primary-color);
-  margin-top:0.5rem;
-}
-.joinus-container a{
-  color: var(--primary-color);
-  text-decoration:none;
-}
-.bi-box-arrow-up-right,
-.email-icon{
-  color: var(--primary-color);
-}
-
-.members-category-container{
-  margin-bottom: 1rem;
-  margin-top:0;
-  padding:1rem;
-  padding-top:2rem;
-  /*padding:1rem;*/
-  background-color: #f9fcf9;
-  border-radius:20px;
-}
-.members-categories-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-  gap: 1.2rem;
-}
-
-.members-category {
-  background-color: var(--osc-white);
-  border-radius: 8px;
-  padding: 1.5rem;
-  border-top: 3px solid var(--primary-color);
-  box-shadow: var(--card-shadow);
-}
-
-.members-category h3 {
-  color: var(--primary-color);
-  margin-top: 0;
-  font-size: 1.2rem;
-}
-.members-category p{
-  text-align: justify;
-  font-size: 0.9rem;
-}
-.social-link{
-  display: inline-flex;         
-  align-items: center;
-  gap: 0.4rem;
-  background: none;              
-  box-shadow: none;               
-  color: var(--primary-color);                 
-  text-decoration: none;
-  font-size: 0.9rem;              
-  width: auto;                  
-  height: auto;                 
-  border: 1px solid #e3e7ed;                  
-  border-radius: 4px;              
-  padding: 0.3rem 0.6rem;                   
-  cursor: pointer;
-  transition: color 0.2s, border-color 0.2s;
-}
-
-.contact-link{
-  display: inline-flex;         
-  align-items: center;
-  gap: 0.4rem;
-  background: none;              
-  box-shadow: none;               
-  color: var(--primary-color);                 
-  text-decoration: none;
-  font-size: 0.9rem;              
-  width: auto;                  
-  height: auto;                 
-  border: 1px solid #e3e7ed;                  
-  border-radius: 4px;              
-  padding: 0.3rem 0.6rem;                   
-  cursor: pointer;
-  transition: color 0.2s, border-color 0.2s;
-}
-.social-link i,
-.contact-link i{
-  font-size: 0.9rem;
-  line-height: 1;      
-  margin: 0; 
-}
-.social-link:hover,
-.contact-link:hover{
-  background-color:rgba(43, 134, 75, 0.98);
-  color: var(--osc-white)!important;
-  border-color:var(--primary-color)!important;
-  transform: translateY(-2px);
-}
-
-.contact-link-container{
-  margin-top:0;
-  display:flex;
-  align-items:center;
-}
-
-@media (max-width: 992px) {
-    .joinus-title h3{
-        font-size: 2rem;
-    }
-}
-
-@media (max-width: 768px) {
-    .joinus-title h3{
-        font-size: 1.8rem;
-        margin: 0;
-    }
-
-}
-
-@media (max-width: 480px) {
-    .joinus-title h3{
-        font-size: 1.5rem;
-    }
-
-
-}
-
-@media (max-width: 360px) {
-    .joinus-title h3{
-        font-size: 1.3rem;
-    }
-}
-
-</style>
-<div class="joinus-container">
-<section id="becoming-a-member" class="level3 joinus-title">
-<h3 class="anchored" data-anchor-id="becoming-a-member">Becoming a member</h3>
-</section>
-<section id="individual-members" class="level4">
-<h4 class="anchored" data-anchor-id="individual-members">Individual Members</h4>
-<div class="members-category-container">
-<div class="members-category">
+<div class="joinus-container about-detail-container">
+<section id="individual-members" class="level3">
+<h3 class="anchored" data-anchor-id="individual-members">Individual Members</h3>
+<div class="card members-category rounded-3 shadow-sm border-top border-3 border-start-0 border-end-0 border-bottom-0">
+<div class="card-body p-4">
 <p>Become a member of the OSC if you want to visibly support the goal of open, responsible, and reproducible research within your disciplines or at LMU Munich more broadly. As a member, you can</p>
 <ul>
 <li>shape our activities (e.g.&nbsp;suggest or lead an event, write research practice guidance, organize a meetup, liaise with stakeholders to inform on the design of incentives and policies)</li>
@@ -452,25 +262,25 @@ if (location.hostname !== 'localhost' && location.hostname !== '127.0.0.1') {
 <li>vote and/or take part in the <a href="../people/scientific-board.html">OSC Scientific Board</a>.</li>
 </ul>
 <p>According to its <a href="../about/statutes.html">statute</a>, all PhD holders (post docs, lecturers, PDs, and Professors) of LMU Munich as well as researchers from other universities or non-university research institutes contributing to foster the goals of the OSC can become members - free of any charge, of course.</p>
-<p><a href="mailto:malika.ihle@lmu.de?subject=OSC%20Membership" class="social-link"> Become an OSC Member <i class="bi bi-arrow-right"></i> </a></p>
+<p><a href="mailto:malika.ihle@lmu.de?subject=OSC%20Membership" class="btn btn-primary btn-sm d-inline-flex align-items-center gap-2"> Become an OSC Member <i class="bi bi-arrow-right"></i> </a></p>
 </div>
 </div>
 </section>
-<section id="osc-fellows" class="level4">
-<h4 class="anchored" data-anchor-id="osc-fellows">OSC Fellows</h4>
-<div class="members-category-container">
-<div class="members-category">
+<section id="osc-fellows" class="level3">
+<h3 class="anchored" data-anchor-id="osc-fellows">OSC Fellows</h3>
+<div class="card members-category rounded-3 shadow-sm border-top border-3 border-start-0 border-end-0 border-bottom-0">
+<div class="card-body p-4">
 <p>Become an OSC Fellow if you are a PhD candidate or a student from LMU Munich wanting to contribute to the OSC’s activities. For instance, you will be recognized with the status of OSC Fellow if you (co-)lead a grassroot initiatives, (co-)organize an event, and/or (co-)deliver a workshop, on your own or with OSC staff or members. The OSC strives to provide <a href="../people/fellows.html">OSC Fellows</a> with further leadership and training opportunities.</p>
-<p><a href="mailto:malika.ihle@lmu.de?subject=OSC%20Fellowship" class="social-link"> Become an OSC Fellow <i class="bi bi-arrow-right"></i> </a></p>
+<p><a href="mailto:malika.ihle@lmu.de?subject=OSC%20Fellowship" class="btn btn-primary btn-sm d-inline-flex align-items-center gap-2"> Become an OSC Fellow <i class="bi bi-arrow-right"></i> </a></p>
 </div>
 </div>
 </section>
-<section id="institutional-members" class="level4">
-<h4 class="anchored" data-anchor-id="institutional-members">Institutional Members</h4>
-<div class="members-category-container">
-<div class="members-category">
+<section id="institutional-members" class="level3">
+<h3 class="anchored" data-anchor-id="institutional-members">Institutional Members</h3>
+<div class="card members-category rounded-3 shadow-sm border-top border-3 border-start-0 border-end-0 border-bottom-0">
+<div class="card-body p-4">
 <p>Departments, faculties, units, or central institutions of the LMU that provide infrastructure or other services that facilitate the goals of the OSC can become <a href="../partners/institutional-members.html">institutional members</a>. Learn more about the benefits of becoming a funding institutional member below and schedule a call with us!</p>
-<p><a href="../partners/becoming-institutional-members.html" class="social-link">Learn more <i class="bi bi-arrow-right"></i></a></p>
+<p><a href="../partners/becoming-institutional-members.html" class="btn btn-primary btn-sm d-inline-flex align-items-center gap-2">Learn more <i class="bi bi-arrow-right"></i></a></p>
 </div>
 </div>
 </section>

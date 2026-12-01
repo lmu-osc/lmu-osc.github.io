@@ -1,8 +1,8 @@
 # Statute
 
-### OSC Statute
-
-*This statute only exists in German.*
+> **NOTE:**
+>
+> This statute only exists in German.
 
 #### § 1 Organisationsform und Sitz
 
