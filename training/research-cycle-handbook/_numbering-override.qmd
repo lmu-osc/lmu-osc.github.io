@@ -1,0 +1,17 @@
+---
+pagetitle: Some title content
+description: "Explore existing resources, check legal requirements, write data management plans, design studies, and prepare preregistrations"
+number-sections: true
+toc: true
+format:
+  html:
+    number-offset: [0]
+  docx:
+    toc: true
+    toc-depth: 3
+    number-sections: true
+    number-offset: [0]
+    reference-doc: "osc-handbook-reference.docx"
+    date: today
+    subtitle: "A guide by the LMU Open Science Center on how to make research open, responsible, and reproducible by design"
+---

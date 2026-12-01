@@ -2,7 +2,6 @@
 title: "Funders"
 format: 
   html:
-    css: styles.css
     page-layout: full
     toc: false
 listing:
@@ -44,12 +43,13 @@ listing:
         amount: "€10K+/year"
         project: "Funding institutional members such as LMU Faculties and Clusters of Excellence provide the center with a yearly membership fee to get priority access to our training programmes and consultations."
 
-  - name: "LMU Psychology Department"
-    image_url: "images/lmu_logo.jpg"
-    website_url: "https://www.lmu.de/psy/de/"
+  - name: "Münchener Universitätsgesellschaft e.V."
+    image_url: "https://unigesellschaft.de/wp-content/uploads/MUG_Logo_21_ohne_SZ.svg"
+    website_url: "https://unigesellschaft.de/ueber-uns/"
     funding:
-      - name: "Departmental Study Grant"
+      - name: "Förderantrag"
         date: "2026"
-        amount: "€5K+"
-        project: "Integration of Open Science training material into the Psychology curriculum"
+        amount: "€3K"
+        project: 'LMU-wide survey "Responsible and reproducible research practices"'
+  
 ---
