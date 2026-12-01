@@ -30,7 +30,7 @@ include-in-header:
         <script src="assets/javascript/equalize_cards.js" defer></script>
 ---
 
-::::::{.column-screen .bg-body-tertiary .py-5}
+::::::{.column-screen .py-5}
 :::::{.column-page}
 
 :::: {.row .hero-row}
@@ -57,7 +57,7 @@ include-in-header:
 
 <!--metrics-->
 
-:::::::{.column-screen .py-5}
+:::::::{.column-screen .bg-body-tertiary .py-5}
 
 ::::::{.column-page}
 
@@ -68,7 +68,7 @@ include-in-header:
 0
 :::
 ::: {.metric-label  .fs-5}
-Researchers trained
+Researchers Trained
 :::
 ::::
 
@@ -77,7 +77,7 @@ Researchers trained
 0
 :::
 ::: {.metric-label .fs-5}
-Professors & Students
+Professor & Student Members
 :::
 ::::
 
