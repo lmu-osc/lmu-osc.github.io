@@ -563,3 +563,5 @@ Version control repository up to date
 Data quality control completed and documented
 
 [Download checklist ](assets/checklists/02-Collect-Manage-Checklist.docx)
+
+[Download Complete Handbook ](../../training/research-cycle-handbook/research-handbook.docx)
