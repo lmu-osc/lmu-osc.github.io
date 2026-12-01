@@ -1,5 +1,4 @@
-/*-- scss:defaults --*/       
-@import "assets/rfs/node_modules/rfs/scss";
+
 
 /*-- scss:rules --*/
 .card-title {
@@ -20,6 +19,7 @@ $lmu-black: #232323;
 
 :root {
   --osc-accent: #00883A;
+  --osc-accent-blue: #0F1987;
   --osc-bg: #fff;
   --osc-black:#232323;
   --osc-muted:#626468;
