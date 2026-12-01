@@ -11,7 +11,9 @@ Come along to talk about code, research tools, and open science in a social envi
 
 ![Hacky Hour logo](images/hackyhour.svg)
 
-Hacky Hour was active in 2024. Any interested parties wanting support to revive it or support for a one-off event can contact the LMU Open Science Center coordinator, [Dr. Malika Ihle](mailto:malika.ihle@lmu.de)
+> **NOTE:**
+>
+> Hacky Hour was active in 2024. Any interested parties wanting support to revive it or support for a one-off event can contact the LMU Open Science Center coordinator, [Dr. Malika Ihle](mailto:malika.ihle@lmu.de)
 
 #### Get Involved
 
