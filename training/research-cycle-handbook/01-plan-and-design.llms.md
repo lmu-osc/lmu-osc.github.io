@@ -611,3 +611,5 @@ Preregistration submitted
 Ethical approval obtained
 
 [Download checklist ](assets/checklists/01-Plan-Design-Checklist.docx)
+
+[Download Complete Handbook ](../../training/research-cycle-handbook/research-handbook.docx)

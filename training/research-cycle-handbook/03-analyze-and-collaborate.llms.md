@@ -477,3 +477,5 @@ Reporting of results follow relevant guidelines (e.g. effect size, confidence i
 Results are separated in preregistered confirmatory vs non preregistered exploratory analyses
 
 [Download checklist ](assets/checklists/03-Analyze-Collaborate-Checklist.docx)
+
+[Download Complete Handbook ](../../training/research-cycle-handbook/research-handbook.docx)

@@ -191,6 +191,22 @@ svg :is(text, tspan) { font-family: inherit !important; font-weight: bold; point
 .orc-gradient-box.preserve-share-checklist { background: #edfff5; border-left-color: #00c057a6;}
 .orc-gradient-box.preserve-share-checklist h1, .orc-gradient-box.preserve-share-checklist h2, .orc-gradient-box.preserve-share-checklist .checklist-icon{color: #000;}
 
+.orc-handbook-download.phase-1 { --button-color: #0066ff; --button-hover: #045bdc; --button-text: #fff; }
+.orc-handbook-download.phase-2 { --button-color: #cc0066; --button-hover: #b9025d; --button-text: #fff; }
+.orc-handbook-download.phase-3 { --button-color: #ffc000; --button-hover: #dca603; --button-text: #000; }
+.orc-handbook-download.phase-4 { --button-color: #00c057; --button-hover: #01a74c; --button-text: #000; }
+.orc-handbook-download .btn {
+  background-color: var(--button-color);
+  border-color: var(--button-color);
+  color: var(--button-text);
+  font-weight: 600;
+}
+.orc-handbook-download .btn:hover,
+.orc-handbook-download .btn:active {
+  background-color: var(--button-hover);
+  border-color: var(--button-hover);
+  color: var(--button-text);
+}
 
 /* 
 customizations for the accordions

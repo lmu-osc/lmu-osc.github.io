@@ -643,3 +643,5 @@ Handle data access requests if only metadata were shared
 Monitor citations and usage metrics of all research outputs
 
 [Download checklist ](assets/checklists/04-Preserve-Share-Checklist.docx)
+
+[Download Complete Handbook ](../../training/research-cycle-handbook/research-handbook.docx)
