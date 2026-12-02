@@ -1,62 +1,142 @@
 ---
-title: "Become a Member"
-body-classes: about-detail-page about-join-page
+title: "Join Us"
+subtitle: "Three ways to get involved with the LMU Open Science Center — all free of charge."
+body-classes: about-join-page
 format: 
   html:
-    css: about.css
     page-layout: full
 ---
 
-::::: {.joinus-container .about-detail-container}
+::::: {.row .row-cols-1 .row-cols-lg-3 .g-4}
 
-### Individual Members
+:::: {.col}
 
+::: {.card .h-100 .shadow-sm}
 
-:::: {.card .members-category .rounded-3 .shadow-sm .border-top .border-3 .border-start-0 .border-end-0 .border-bottom-0}
-::: {.card-body .p-4}
+::: {.card-body .d-flex .flex-column .p-4}
 
-Become a member of the OSC if you want to visibly support the goal of open, responsible, and reproducible research within your disciplines or at LMU Munich more broadly. As a member, you can
+::: {.d-flex .align-items-start .gap-3 .mb-3}
 
+<p class="mb-0"><i class="bi bi-person-check fs-3 text-secondary" aria-hidden="true"></i></p>
 
-* shape our activities (e.g. suggest or lead an event, write research practice guidance, organize a meetup, liaise with stakeholders to inform on the design of incentives and policies)
-* network with like-minded researchers across disciplines (from networking lunch to writing meta research proposals together), and 
-* vote and/or take part in the [OSC Scientific Board](/people/scientific-board.qmd).
+::: {.flex-grow-1}
 
+<p class="text-uppercase small fw-semibold text-body-secondary mb-0">For LMU PhD holders & researchers</p>
 
-According to its [statute](statutes.qmd), all PhD holders (post docs, lecturers, PDs, and Professors) of LMU Munich as well as researchers from other universities or non-university research institutes contributing to foster the goals of the OSC can become members - free of any charge, of course.
-
-<a href="mailto:malika.ihle@lmu.de?subject=OSC%20Membership" class="btn btn-primary btn-sm d-inline-flex align-items-center gap-2">
-  Become an OSC Member <i class="bi bi-arrow-right"></i>
-</a>
+## Individual Members[^individual_member_note] {.h5 .mb-0 .opacity-100}
 
 :::
+
+:::
+
+<p class="text-body-secondary">Visibly support the goal of open, responsible, and reproducible research in your discipline and at LMU Munich more broadly.</p>
+
+<ul class="list-unstyled d-grid gap-2 mb-4">
+  <li><i class="bi bi-check-lg text-success me-1" aria-hidden="true"></i>Shape our activities — suggest or lead an event, write research-practice guidance, organize a meetup, or liaise with stakeholders on the design of incentives and policies.</li>
+  <li><i class="bi bi-check-lg text-success me-1" aria-hidden="true"></i>Network with like-minded researchers across disciplines.</li>
+  <li><i class="bi bi-check-lg text-success me-1" aria-hidden="true"></i>Vote and take part in the <a href="/people/scientific-board.qmd">OSC Scientific Board</a>.</li>
+</ul>
+
+[^individual_member_note]: Open to all holders of a PhD or equivalent terminal degree at LMU Munich (e.g. postdocs, lecturers, PDs, and professors), and to researchers from other universities or research institutes who contribute to the goals of the OSC, according to the [statutes](statutes.qmd).
+
+::: {.mt-auto}
+
+<p class="mb-0"><a href="mailto:malika.ihle@lmu.de?subject=OSC%20Membership" class="btn btn-primary btn-sm">Become an OSC Member <i class="bi bi-arrow-right" aria-hidden="true"></i></a></p>
+
+:::
+
+:::
+
+:::
+
 ::::
 
-### OSC Fellows
+:::: {.col}
 
+::: {.card .h-100 .shadow-sm}
 
-:::: {.card .members-category .rounded-3 .shadow-sm .border-top .border-3 .border-start-0 .border-end-0 .border-bottom-0}
-::: {.card-body .p-4}
+::: {.card-body .d-flex .flex-column .p-4}
 
-Become an OSC Fellow if you are a PhD candidate or a student from LMU Munich wanting to contribute to the OSC's activities. For instance, you will be recognized with the status of OSC Fellow if you (co-)lead a grassroot initiatives, (co-)organize an event, and/or (co-)deliver a workshop, on your own or with OSC staff or members. The OSC strives to provide [OSC Fellows](/people/fellows.qmd) with further leadership and training opportunities.
+::: {.d-flex .align-items-start .gap-3 .mb-3}
 
-<a href="mailto:malika.ihle@lmu.de?subject=OSC%20Fellowship" class="btn btn-primary btn-sm d-inline-flex align-items-center gap-2">
-  Become an OSC Fellow <i class="bi bi-arrow-right"></i>
-</a>
+<p class="mb-0"><i class="bi bi-mortarboard fs-3 text-secondary" aria-hidden="true"></i></p>
+
+::: {.flex-grow-1}
+
+<p class="text-uppercase small fw-semibold text-body-secondary mb-0">For PhD candidates & students</p>
+
+## OSC Fellows[^osc_fellows_note] {.h5 .mb-0 .opacity-100}
 
 :::
+
+:::
+
+<p class="text-body-secondary">Contribute to the OSC's activities and gain recognition, leadership experience, and training along the way.</p>
+
+<ul class="list-unstyled d-grid gap-2 mb-4">
+  <li><i class="bi bi-check-lg text-success me-1" aria-hidden="true"></i>(Co-)lead a grassroots initiative, (co-)organize an event, or (co-)deliver a workshop — on your own or with OSC staff and members.</li>
+  <li><i class="bi bi-check-lg text-success me-1" aria-hidden="true"></i>Be recognized as an <a href="/people/fellows.qmd">OSC Fellow</a> and connect with our community.</li>
+  <li><i class="bi bi-check-lg text-success me-1" aria-hidden="true"></i>Access further leadership and training opportunities.</li>
+</ul>
+
+[^osc_fellows_note]: Open to all enrolled bachelors, masters, and doctoral students at LMU Munich who contribute to the goals of the OSC, often by organizing or (co-)leading events, workshops, or grassroots initiatives.
+
+::: {.mt-auto}
+
+<p class="mb-0"><a href="mailto:malika.ihle@lmu.de?subject=OSC%20Fellowship" class="btn btn-outline-primary btn-sm">Become an OSC Fellow <i class="bi bi-arrow-right" aria-hidden="true"></i></a></p>
+
+:::
+
+:::
+
+:::
+
 ::::
 
+:::: {.col}
 
-### Institutional Members
+::: {.card .h-100 .shadow-sm}
 
-:::: {.card .members-category .rounded-3 .shadow-sm .border-top .border-3 .border-start-0 .border-end-0 .border-bottom-0}
-::: {.card-body .p-4}
-Departments, faculties, units, or central institutions of the LMU that provide infrastructure or other services that facilitate the goals of the OSC can become [institutional members](/partners/institutional-members.html). Learn more about the benefits of becoming a funding institutional member below and schedule a call with us!
+::: {.card-body .d-flex .flex-column .p-4}
 
-<a href="/partners/becoming-institutional-members.html" class="btn btn-primary btn-sm d-inline-flex align-items-center gap-2">Learn more <i class="bi bi-arrow-right"></i></a>
+::: {.d-flex .align-items-start .gap-3 .mb-3}
+
+<p class="mb-0"><i class="bi bi-building fs-3 text-secondary" aria-hidden="true"></i></p>
+
+::: {.flex-grow-1}
+
+<p class="text-uppercase small fw-semibold text-body-secondary mb-0">For LMU departments & institutions</p>
+
+## Institutional Members {.h5 .mb-0 .opacity-100}
 
 :::
+
+:::
+
+<p class="text-body-secondary">Departments, faculties, units, or central institutions of LMU facilitating the OSC's goals can become <a href="/partners/institutional-members.html">institutional members</a>.</p>
+
+<ul class="list-unstyled d-grid gap-2 mb-4">
+  <li><i class="bi bi-check-lg text-success me-1" aria-hidden="true"></i>Gain recognition as a funding institutional member.</li>
+  <li><i class="bi bi-check-lg text-success me-1" aria-hidden="true"></i>Support shared infrastructure and services for open science at LMU.</li>
+  <li><i class="bi bi-check-lg text-success me-1" aria-hidden="true"></i>Schedule a call with us to see how membership fits your unit.</li>
+</ul>
+
+::: {.mt-auto}
+
+<p class="mb-0"><a href="/partners/becoming-institutional-members.html" class="btn btn-outline-primary btn-sm">Learn more <i class="bi bi-arrow-right" aria-hidden="true"></i></a></p>
+
+:::
+
+:::
+
+:::
+
 ::::
 
 :::::
+
+:::: {.bg-body-tertiary .rounded-3 .p-3 .p-md-4 .mt-4 .text-body-secondary}
+
+Not sure which option fits? Write to [Malika Ihle](mailto:malika.ihle@lmu.de?subject=OSC%20Membership) — we are happy to help you find the right way to get involved.
+
+::::
