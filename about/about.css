@@ -34,18 +34,10 @@
   margin-block-end: 0;
 }
 
-/* Shared layout and typography for Join Us and Statute. */
+/* Statute page typography. */
 .about-detail-page .about-detail-container p,
 .about-detail-page .about-detail-container li {
   text-align: justify;
   line-height: 1.85;
 }
 
-.about-join-page .joinus-container > section + section {
-  margin-block-start: 2rem;
-}
-
-.about-join-page .joinus-container a:not(.btn) {
-  color: var(--osc-accent);
-  text-decoration: none;
-}

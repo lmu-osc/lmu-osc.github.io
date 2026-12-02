@@ -1,4 +1,4 @@
-# Becoming Institutional Member
+# Become an Institutional Member
 
 The interdisciplinary LMU Open Science Center (OSC) has the mission to promote and foster open research practices at the LMU and beyond. Open research practices include, for example, the preregistration of studies, sharing data, materials, analysis scripts for computational reproducibility, and providing the published results in an open access format. Overall, open research practices increase the transparency, efficiency, and credibility of research.
 

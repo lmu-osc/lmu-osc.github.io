@@ -1,25 +1,47 @@
-# Becoming a member
+# Join Us
 
-### Individual Members
+Three avenues to get involved with the LMU Open Science Center — and stay connected by [signing up for our email list](https://lists.lrz.de/mailman/listinfo/lmu-osc).
 
-Become a member of the OSC if you want to visibly support the goal of open, responsible, and reproducible research within your disciplines or at LMU Munich more broadly. As a member, you can
+For LMU PhD holders & researchers
 
-- shape our activities (e.g. suggest or lead an event, write research practice guidance, organize a meetup, liaise with stakeholders to inform on the design of incentives and policies)
-- network with like-minded researchers across disciplines (from networking lunch to writing meta research proposals together), and
-- vote and/or take part in the [OSC Scientific Board](../people/scientific-board.llms.md).
+## Individual Members[^1]
 
-According to its [statute](../about/statutes.llms.md), all PhD holders (post docs, lecturers, PDs, and Professors) of LMU Munich as well as researchers from other universities or non-university research institutes contributing to foster the goals of the OSC can become members - free of any charge, of course.
+Visibly support the goal of open, responsible, and reproducible research in your discipline and at LMU Munich more broadly.
+
+- Shape our activities — suggest or lead an event, write research-practice guidance, organize a meetup, or liaise with stakeholders on the design of incentives and policies.
+- Network with like-minded researchers across disciplines.
+- Vote and take part in the [OSC Scientific Board](../people/scientific-board.llms.md).
 
 [Become an OSC Member ](mailto:malika.ihle@lmu.de?subject=OSC%20Membership)
 
-### OSC Fellows
+For PhD candidates & students
 
-Become an OSC Fellow if you are a PhD candidate or a student from LMU Munich wanting to contribute to the OSC’s activities. For instance, you will be recognized with the status of OSC Fellow if you (co-)lead a grassroot initiatives, (co-)organize an event, and/or (co-)deliver a workshop, on your own or with OSC staff or members. The OSC strives to provide [OSC Fellows](../people/fellows.llms.md) with further leadership and training opportunities.
+## OSC Fellows[^2]
+
+Contribute to the OSC’s activities and gain recognition, leadership experience, and training along the way.
+
+- (Co-)lead a grassroots initiative, (co-)organize an event, or (co-)deliver a workshop — on your own or with OSC staff and members.
+- Be recognized as an [OSC Fellow](../people/fellows.llms.md) and connect with our community.
+- Access further leadership and training opportunities.
 
 [Become an OSC Fellow ](mailto:malika.ihle@lmu.de?subject=OSC%20Fellowship)
 
-### Institutional Members
+For LMU departments & institutions
 
-Departments, faculties, units, or central institutions of the LMU that provide infrastructure or other services that facilitate the goals of the OSC can become [institutional members](../partners/institutional-members.llms.md). Learn more about the benefits of becoming a funding institutional member below and schedule a call with us!
+## Institutional Members
+
+Departments, faculties, units, or central institutions of LMU facilitating the OSC’s goals can become [institutional members](../partners/institutional-members.llms.md).
+
+- Gain recognition as a funding institutional member.
+- Support shared infrastructure and services for open science at LMU.
+- Schedule a call with us to see how membership fits your unit.
 
 [Learn more ](../partners/becoming-institutional-members.llms.md)
+
+Not sure which option fits? Write to [Malika Ihle](mailto:malika.ihle@lmu.de?subject=OSC%20Membership) — we are happy to help you find the right way to get involved.
+
+## Footnotes
+
+[^1]: Open to all holders of a PhD or equivalent terminal degree at LMU Munich (e.g. postdocs, lecturers, PDs, and professors), and to researchers from other universities or research institutes who contribute to the goals of the OSC, according to the [statutes](../about/statutes.llms.md).
+
+[^2]: Open to all enrolled bachelors, masters, and doctoral students at LMU Munich who contribute to the goals of the OSC, often by organizing or (co-)leading events, workshops, or grassroots initiatives.
