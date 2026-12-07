@@ -23,4 +23,4 @@ The educator toolkit has been developed by the [LMU Open Science Center](../) in
 
 ##### Questions about the educator toolkit?
 
-[Contact us](mailto:s.grebmer@lmu.de?subject=Question%20about%20the%20educator%20toolkit)
+[Contact us](mailto:osc@lmu.de?subject=Question%20about%20the%20educator%20toolkit)
