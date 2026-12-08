@@ -46,7 +46,7 @@ include-in-header:
 
 [The researcher-led LMU Open Science Center (OSC) advances research excellence at LMU Munich by promoting open, responsible, and reproducible practices.]{.fs-5 .lh-lg .hero-subtitle}
 
-[Learn More About OSC](about/index.qmd){.btn .btn-primary .mt-2 .fw-bold .learn-more-button}
+[Learn More](about/index.qmd){.btn .btn-primary .mt-2 .fw-bold .learn-more-button}
 
 :::
 ::::
@@ -64,7 +64,7 @@ include-in-header:
 ::::: {.row .row .row-cols-1 .row-cols-sm-2 .row-cols-md-3 .text-center .justify-content-center .g-4}
 
 :::: {.col}
-::: {.metric-value .text-lmu-acc-blue .fw-bold .display-6 data-target="4500"}
+::: {.metric-value .text-lmu-acc-blue .fw-bold .display-6 data-target="4500+"}
 0
 :::
 ::: {.metric-label  .fs-5}
@@ -82,7 +82,7 @@ Professor & Student Members
 ::::
 
 :::: {.col}
-::: {.metric-value .text-lmu-acc-blue .fw-bold .display-6 data-target="470"}
+::: {.metric-value .text-lmu-acc-blue .fw-bold .display-6 data-target="470+"}
 0
 :::
 ::: {.metric-label .fs-5}
