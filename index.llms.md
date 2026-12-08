@@ -69,6 +69,14 @@ Keep up to date with our latest news releases, and upcoming events.
 
 News [View All News](news/index.llms.md)
 
+###### Dec 7, 2026
+
+##### [Newsletter December 2026](news/news/2026-12-07-newsletter-december.llms.md)
+
+Read the latest news and updates from the LMU Open Science Center in our December 2026 newsletter.
+
+[Read More →](news/news/2026-12-07-newsletter-december.llms.md)
+
 ###### Nov 27, 2026
 
 ##### [Reproducibility Recognized In Academic Recruitment At LMU](news/news/2026-11-27-evaluation-criteria-lmu.llms.md)
@@ -84,14 +92,6 @@ Reward for Open Science Practices? LMU Department of Psychology considers resear
 Isn't Open Access enough? OSC members Markus Gebhardt and Nikola Ebenbeck urge and instruct their research field to take the next steps towards Open Science.
 
 [Read More →](news/news/2026-11-20-open-access-analysis.llms.md)
-
-###### Nov 12, 2026
-
-##### [There Is More Than One Way to Share Clinical Trial Data](news/news/2026-11-12-clinical-data-sharing.llms.md)
-
-How to deal with sensitive data sharing? it’s not an all or nothing decision! OSC member Ulrich Mansmann advocates for a more granular approach.
-
-[Read More →](news/news/2026-11-12-clinical-data-sharing.llms.md)
 
 Events [View All Events](events/index.llms.md)
 
