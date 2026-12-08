@@ -35,7 +35,9 @@ website:
         text: About
       - text: People
         icon: people
-        menu:
+        menu: 
+          - text: Join Us!
+            href: about/join-us.qmd
           - people/management.qmd
           - text: Staff
             href: people/staff.qmd

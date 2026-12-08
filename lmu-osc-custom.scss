@@ -72,11 +72,6 @@ $lmu-black: #232323;
   }
 }
 
-// Accent border for Bootstrap membership cards
-.about-join-page .members-category {
-  --bs-border-color: var(--osc-accent);
-}
-
 // Outline buttons on the About landing and Join Us pages
 .about-page .btn-outline-primary,
 .about-join-page .btn-outline-primary {
