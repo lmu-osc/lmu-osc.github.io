@@ -36,7 +36,7 @@ Questions? Contact [Moritz Schiltenwolf](mailto:meta-rep.coordination@psy.lmu.de
 
 ######  14:00-17:00 CET \|  Hybrid \|  English
 
-What is preregistration? How do I do that well? Learn how to preregister and why, and debate the benefits and limitations of this practice. -- save the date. registration tba --
+How to rigorously plan your study design to answer your hypothesis and avoid getting false-positive statistical results? Learn how to preregister and debate the benefits and limitations of this practice. -- save the date. registration tba --
 
 Instructors: Malika Ihle
 
