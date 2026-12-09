@@ -107,7 +107,7 @@ Explore how to communicate research clearly and responsibly, engage different au
 
 ##### [Get started with Preregistration - What, Why and How?](events/events/2027-02-26-preregistratation-workshop.llms.md)
 
-What is preregistration? How do I do that well? Learn how to preregister and why, and debate the benefits and limitations of this practice. -- save the date. registration tba --
+How to rigorously plan your study design to answer your hypothesis and avoid getting false-positive statistical results? Learn how to preregister and debate the benefits and limitations of this practice. -- save the date. registration tba --
 
 [See Event →](events/events/2027-02-26-preregistratation-workshop.llms.md)
 
