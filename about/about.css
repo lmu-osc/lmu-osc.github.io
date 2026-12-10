@@ -19,6 +19,28 @@
   color:#4d4c4c;
 }
 
+/* Mission checklist */
+.about-page .mission-checklist ul {
+  list-style: none;
+  padding-left: 0;
+  margin-left: 0;
+}
+
+.about-page .mission-checklist li {
+  display: flex;
+  gap: 0.65rem;
+  align-items: flex-start;
+}
+
+.about-page .mission-check-icon {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #f4f1f1;
+  color: var(--osc-accent);
+  font-size: 0.75rem;
+}
+
 /* Card pop on hover */
 .about-page .hover-pop {
   transition: transform 0.25s ease, box-shadow 0.25s ease;
