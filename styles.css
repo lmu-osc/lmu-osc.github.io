@@ -3,10 +3,9 @@
   object-fit: cover;
 }
 
-h1 {
-  font-size: 3rem;
-  font-weight: 900;              
-  color: var(--osc-accent);               
+h1 {        
+  color: var(--osc-accent); 
+  font-weight: bold;        
 }
 
 h2, h3, h4, h5, h6 {
@@ -56,7 +55,6 @@ ul#quarto-sidebar-section-1.collapse.list-unstyled.sidebar-section.depth1.show >
   top: 0;
   z-index: 1000;
   box-shadow: 0 2px 12px rgba(44, 134, 75, 0.08);
-  background: var(--osc-accent);
   color: var(--osc-bg)!important;
   transition: background 0.3s;
 }
