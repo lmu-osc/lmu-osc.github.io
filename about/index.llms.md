@@ -1,7 +1,12 @@
 # About Us
 
-The interdisciplinary LMU Open Science Center (OSC) promotes and fosters open research practices at LMU Munich and beyond, supporting LMU’s strategic commitment to excellent, responsible, and internationally competitive research. In a global research environment where world-leading institutions are redefining standards of good research practice, the OSC ensures that LMU researchers are equipped to meet and actively shape these evolving standards.\
-\
+The interdisciplinary LMU Open Science Center (OSC) promotes and fosters open research practices at LMU Munich and beyond, supporting LMU’s strategic commitment to excellent, responsible, and internationally competitive research. In a global research environment where world-leading institutions are redefining standards of good research practice, the OSC ensures that LMU researchers are equipped to meet and actively shape these evolving standards.
+
+- ✓ Essential training in the highest standards of reproducible research methods
+- ✓ Digital sovereignty and resilience to global challenges through open source workflows
+- ✓ Transparency as foundation for trust and evidence-based societal debates
+- ✓ Reliable scientific data as a critical foundation for responsible AI, digitalization, and societal translation
+
 The LMU Open Science Center was supported by LMUexcellent, funded by the Federal Ministry of Education and Research (BMBF) and the Free State of Bavaria under the Excellence Strategy of the Federal Government and the Länder. [View all our Funders ](../partners/funders.llms.md)
 
 # An error occurred.
