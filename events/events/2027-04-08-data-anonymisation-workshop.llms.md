@@ -8,7 +8,8 @@ April 8, 2027
 
 #####  Location
 
-LMU Munich\
+[LMU Munich\
+](https://maps.app.goo.gl/JwbJg7ZQiafLG711A)
 
 #####  Format
 

@@ -10,7 +10,7 @@ February 26, 2027
 #####  Location
 
 [Leo 13, 3322\
-Leopoldstraße 13, 80802 München, Germany](https://maps.app.goo.gl/3ARjEa3XWKn33UC58)
+Leopoldstraße 13, 80802 München, Germany](https://maps.app.goo.gl/JwbJg7ZQiafLG711A)
 
 #####  Format
 
