@@ -62,14 +62,6 @@ Keep up to date with our latest news releases, and upcoming events.
 
 ![Workshop](./events/images/workshop.svg)
 
-###### In-person · Dec 17, 2026
-
-##### Connecting Science and Society: Effective Strategies for Science Communication and Public Engagement of Psychological Science
-
-Explore how to communicate research clearly and responsibly, engage different audiences, and work with journalists and the public. In this two-day interactive workshop with Dr. Marie Luise Schreiter, participants develop a science communication or public-engagement idea based on their own research.
-
-![Workshop](./events/images/workshop.svg)
-
 ###### Hybrid · Feb 26, 2027
 
 ##### Get started with Preregistration - What, Why and How?
@@ -83,6 +75,14 @@ How to rigorously plan your study design to answer your hypothesis and avoid get
 ##### Keynote opening lecture: Modelling and Communicating Scientific Uncertainty
 
 Open scientific comminication vs. trustworthiness of scientific research? Join the lecture given by Gerd Gigerenzer on communication of scientific evidence and uncertainty.
+
+![Symposium](./events/images/symposium.svg)
+
+###### In-Person · Mar 16, 2027
+
+##### Symposium: Modelling and Communicating Scientific Uncertainty
+
+Open scientific comminication vs. trustworthiness of scientific research? Join the symposium at the LMU Center for Advanced Studies (CAS), exploring this paradox at the intersection between Open Science and science communication and discusses how Bayesian approaches can improve the modelling and communication of scientific evidence and uncertainty.
 
 [ All News](news/index.llms.md)
 
