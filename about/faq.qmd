@@ -192,9 +192,9 @@ We also explore metascientific questions: examining how research is conducted, c
 
 <div class="faq-content">
 
-We follow The Eleven strategies for making reproducible research and open science training the norm at research institutions proposed by [Kohrs et al](https://doi.org/10.7554/eLife.89736) . 
+We follow Eleven strategies for making reproducible research and open science training the norm at research institutions proposed by [Kohrs et al.](https://doi.org/10.7554/eLife.89736) . 
 
-These strategies are grouped into three dimensions: adapting research assessment criteria, training, and community building. Here is how they're implemented at the LMU:
+These strategies are grouped into three dimensions. Here is how they're implemented at the LMU:
 
 
 ::: {.strategy-section}
@@ -230,7 +230,7 @@ The Department of Psychology provides a [template](https://www.lmu.de/psy/en/res
 
 Some LMU departments, including Psychology, ask applicants for professorships to describe their past and planned implementation of Open Science practices.
 
-The Open Science Center supports LMU faculties that want to introduce similar changes to their research assessment procedures.
+The Open Science Center supports LMU faculties that want to introduce similar changes to their research assessment procedures and associates with the initiative [*Coalition for Advancing Research Assessment*](https://www.coara.org/).
 
 </div>
 </details>
@@ -327,8 +327,8 @@ The Volkswagen Foundation is funding two LMU Open Science Center (OSC) projects 
 
 <div class="strategy-content">
 
- To ignite metascientific skills, students are asked to reproduce analyses from articles (e.g. with OSC member Heidi Seibold from [@digiresacademy.bsky.social](https://bsky.app/profile/digiresacademy.bsky.social)) or conduct registered replications (e.g. see [@giladfeldman.bsky.social](https://bsky.app/profile/giladfeldman.bsky.social)'s work!)
-**change!!**
+ To ignite metascientific skills, students are asked to reproduce analyses from articles or conduct registered replications (e.g. contributing to  [CREP](https://www.crep-psych.org/)).
+
 </div>
 </details>
 
@@ -337,19 +337,21 @@ The Volkswagen Foundation is funding two LMU Open Science Center (OSC) projects 
 
 ::: {.strategy-section .strategy-training}
 
-## 2. Building communities
+## 3. Building communities
 
 ::: {.strategy-grid}
 
 <details class="strategy-card">
 <summary>
 <span class="strategy-number">Strategy 9</span>
-<h3>Build community-learning opportunities</h3>
+<h3>Build Community-Learning opportunities</h3>
 </summary>
 
 <div class="strategy-content">
 
 At the LMU, [@lmu-osc.bsky.social](https://bsky.app/profile/lmu-osc.bsky.social)  fosters the exchange of ideas & critical reflection by organizing various meetups, e.g. the [@reproducibilitea.org](https://bsky.app/profile/reproducibilitea.org)  journal club, or the Hacky Hour. 
+
+We do community building activities, to foster exchange and support between researchersa and establish consensus, as you can see in our [event list](https://www.osc.lmu.de/events/) and [Local Open Sciences Initivatives](https://www.osc.lmu.de/partners/local-os-initiatives.html). 
 
 </div>
 </details>
@@ -357,7 +359,7 @@ At the LMU, [@lmu-osc.bsky.social](https://bsky.app/profile/lmu-osc.bsky.social)
 <details class="strategy-card">
 <summary>
 <span class="strategy-number">Strategy 10</span>
-<h3>Create resource hubs</h3>
+<h3>Create Resource Hubs</h3>
 </summary>
 
 <div class="strategy-content">
@@ -371,7 +373,7 @@ LMU Member? Become an advocate: [Join us! - Open Science Center - LMU Munich](ht
 <details class="strategy-card">
 <summary>
 <span class="strategy-number">Strategy 11</span>
-<h3>Connect Open Science initiatives</h3>
+<h3>Connect Open Science Initiatives</h3>
 </summary>
 
 <div class="strategy-content">
@@ -384,6 +386,13 @@ LMU Member? Become an advocate: [Join us! - Open Science Center - LMU Munich](ht
 :::
 :::
 
+### Error Culture
+We also promote norms around Reviewing and [Error Culture](https://doi.org/10.1098/rsos.242233). Here is what is important in our work:
+- Honest errors are an inherent aspect of Human behaviour.
+- They can be percieved as questionable research practices or even misconduct so researchers may be reluctant to be open about their errors.
+- Our current hypothesis: Because academic work fundamentally relies on trust, attempts to conceal errors will erode this foundation. Instead, openness and transparency about errors will build trust and help establish lasting, collaborative networks.
+
+
 We hope to amplify the impact of all initiatives and foster collaborations!
 
 </div>
@@ -393,12 +402,34 @@ We hope to amplify the impact of all initiatives and foster collaborations!
 <details class="faq-item" markdown="1">
 <summary>
   <span class="faq-number">05</span>
-  <span class="faq-question">How can you contribute?</span>
+  <span class="faq-question">What do we offer?</span>
 </summary>
 
 <div class="faq-content">
 
-To be explained.
+Find a collection of resources to facilitate Open Science Practices here:
+[Open Science Toolbox](https://osf.io/zjrhu/files/mwng8).
+
+Those are 10 Easy steps every researcher can take towards a more transparent and reproducible research practice.
+
+**Are there any local community building/networking opportunities?**
+
+::: {.details .faq-item summary="Are there any local community building/networking opportunities?" group="faq-billing"}
+The OSC offers a yearly [Summer school](https://lmu-osc.github.io/Open-Science-Summer-School-2026/), year-around [Events](https://www.osc.lmu.de/events/) and supports [Local Initiatives](https://www.osc.lmu.de/partners/local-os-initiatives.html).
+:::
+
+#####  **I am new to Open Science, where do I start?**
+
+::: {.details .faq-item summary="I am new to Open Science, where do I start?" group="faq-billing"}
+We offer a Student Track in form of a [Train-the-Trainer Programme](https://lmu-osc.github.io/train-the-trainer-open-research/). Researchers and Student can learn specific skills with our [Self Learning Catalog](https://www.osc.lmu.de/training/self-learning.html) and our [Research Cycle Handbook](https://www.osc.lmu.de/training/research-cycle-handbook.html) supports early career researchers.
+:::
+
+##### **Where do I find support/guidelines to teach Open Science?**
+
+::: {.details .faq-item summary="Where do I find support to teach Open Science ?" group="faq-billing"}
+The OSC offers an [Educator Toolkit](https://www.osc.lmu.de/training/educator-toolkit.html), which includes [pedagogy trainings](https://lmu-osc.github.io/train-the-trainer-open-research/) and provides teaching materials for [novices](https://lmu-osc.github.io/teaching-material-for-novices/) and [researchers](https://www.osc.lmu.de/training/self-learning.html).
+:::
+
 
 </div>
 </details>
@@ -407,12 +438,27 @@ To be explained.
 <details class="faq-item" markdown="1">
 <summary>
   <span class="faq-number">06</span>
-  <span class="faq-question">Why should you care about Open Science?</span>
+  <span class="faq-question">How can you contribute?</span>
 </summary>
 
 <div class="faq-content">
 
-To be explained.
+## 1. Training
+
+::: {.strategy-grid}
+
+<details class="strategy-card">
+<summary>
+<span class="strategy-number">Opportunity</span>
+<h3>Co-Lead a Workshop</h3>
+</summary>
+
+<div class="strategy-content">
+
+TEXT
+
+</div>
+</details>
 
 </div>
 </details>
