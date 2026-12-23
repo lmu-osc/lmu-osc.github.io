@@ -81,6 +81,23 @@ page-layout: full
     </div>
 </section>
 
+<!--- FAQ section --->
+<section class="about-section">
+  <div class="bg-body-tertiary rounded-4 p-4">
+    <h2 class="mb-0 fs-4 fw-bold">Want to Learn More About Open Science?</h2>
+
+    <p class="mb-3 mt-3 fs-5 text-align-justify about-us-text">
+      Are you new to Open Science or curious about what the LMU Open Science Center does? 
+      Explore our Frequently Asked Questions to learn more about Open Science, our approach, 
+      and how you can contribute to fostering open and reproducible research.
+    </p>
+
+    <a href="faq.html" class="btn btn-success">
+      Explore our FAQ <i class="bi bi-arrow-right ms-2"></i>
+    </a>
+  </div>
+</section>
+
 <!-- Staff and Governance -->
 <section class="about-section">
     <div class="bg-body-tertiary rounded-4">
