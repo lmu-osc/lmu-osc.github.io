@@ -1,0 +1,256 @@
+/* =========================================
+   FAQ – Main accordion
+========================================= */
+
+.faq-item {
+  background: #f8faf8;
+  border: 1px solid #dce9df;
+  border-radius: 10px;
+  margin: 1rem 0;
+  overflow: hidden;
+  transition: box-shadow 0.2s ease;
+}
+
+.faq-item:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.07);
+}
+
+.faq-item > summary {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 24px;
+  cursor: pointer;
+  list-style: none;
+  position: relative;
+  padding-right: 55px;
+}
+
+.faq-item > summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item > summary::after {
+  content: "+";
+  position: absolute;
+  right: 24px;
+  color: #087D3D;
+  font-size: 1.7rem;
+  font-weight: 500;
+}
+
+.faq-item[open] > summary::after {
+  content: "−";
+}
+
+.faq-number {
+  color: #087D3D;
+  background: #e3f1e7;
+  border-radius: 8px;
+  padding: 8px 11px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  flex-shrink: 0;
+}
+
+.faq-question {
+  font-size: 1.15rem;
+  font-weight: 650;
+  color: #333;
+}
+
+.faq-content {
+  border-top: 1px solid #dce9df;
+  padding: 24px;
+  line-height: 1.7;
+}
+
+.faq-content h3 {
+  margin-top: 1.5rem;
+}
+
+.faq-content h2 {
+  margin-top: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+/* =========================================
+   Strategy sections
+========================================= */
+
+.strategy-section {
+  margin: 2.5rem 0;
+}
+
+.strategy-section h2 {
+  background: #087D3D;
+  color: white;
+  padding: 14px 18px;
+  border-radius: 6px;
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.strategy-training h2 {
+  background: #216B36;
+}
+
+.strategy-community h2 {
+  background: #3B7750;
+}
+
+/* =========================================
+   Strategy card grid
+========================================= */
+
+.strategy-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+/* Individual expandable cards */
+
+.strategy-card {
+  background: #f5f8f5;
+  border: 1px solid #dce9df;
+  border-radius: 8px;
+  padding: 18px;
+  transition: box-shadow 0.2s ease;
+}
+
+.strategy-card:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* Clickable card heading */
+
+.strategy-card summary {
+  cursor: pointer;
+  list-style: none;
+  position: relative;
+  padding-right: 25px;
+}
+
+.strategy-card summary::-webkit-details-marker {
+  display: none;
+}
+
+.strategy-card summary::after {
+  content: "+";
+  position: absolute;
+  right: 0;
+  top: 0;
+  color: #087D3D;
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+.strategy-card[open] summary::after {
+  content: "−";
+}
+
+/* Strategy number */
+
+.strategy-number {
+  display: block;
+  color: #087D3D;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.strategy-card h3 {
+  font-size: 1.05rem;
+  margin: 0;
+  color: #333;
+}
+
+/* Expanded content */
+
+.strategy-content {
+  border-top: 1px solid #dce9df;
+  margin-top: 15px;
+  padding-top: 12px;
+  font-size: 0.93rem;
+  line-height: 1.6;
+}
+
+.strategy-content a {
+  color: #087D3D;
+  font-weight: 600;
+}
+
+/* =========================================
+   Mobile layout
+========================================= */
+
+@media (max-width: 650px) {
+
+  .strategy-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .faq-item > summary {
+    padding: 16px;
+    padding-right: 45px;
+  }
+
+  .faq-question {
+    font-size: 1rem;
+  }
+
+  .faq-content {
+    padding: 18px;
+  }
+
+}
+
+
+/* Open Science aims cards */
+
+.aims-grid {
+  row-gap: 1.25rem;
+}
+
+.aims-grid .card {
+  border: 1px solid #dfe7e1;
+  border-radius: 12px;
+  background-color: #f8faf8;
+  box-shadow: none;
+  transition: transform 0.2s ease,
+              box-shadow 0.2s ease;
+}
+
+.aims-grid .card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 16px rgba(0,0,0,0.06);
+}
+
+.aims-grid .card-body {
+  padding: 1.75rem;
+}
+
+.aims-icon {
+  display: block;
+  font-size: 2rem;
+  color: #218c55;
+  margin-bottom: 1rem;
+}
+
+.aims-grid h4 {
+  font-size: 1.3rem;
+  line-height: 1.35;
+  color: #218c55;
+  margin-bottom: 1rem;
+  font-weight: 650;
+}
+
+.aims-grid p {
+  font-size: 1rem;
+  line-height: 1.65;
+  color: #414141;
+  margin-bottom: 0;
+}

@@ -1,0 +1,579 @@
+---
+pagetitle: "Frequently Asked Questions"
+description: "Find out more about Open Science and the LMU Open Science Center."
+format:
+  html:
+    css: "faq-styles.css"
+---
+
+# Frequently Asked Questions {#sec-frequently-asked-questions}
+
+You’re new to the LMU Open Science Center or to Open Science in general? Find out more about what Open Science is, what we do, why and how you can contribute in this FAQ!
+
+<details class="faq-item" markdown="1">
+<summary>
+  <span class="faq-number">01</span>
+  <span class="faq-question">What is Open Science?</span>
+</summary>
+
+<div class="faq-content">
+
+According to UNESCO's *Recommendation on Open Science (2021)*, Open Science builds on the “principles of academic freedom, research integrity and scientific excellence.” It introduces a new paradigm for conducting and sharing research by opening up scientific knowledge, tools and processes.
+
+::: {.callout-note title="UNESCO's definition of Open Science" icon="quote"}
+Open Science builds on the principles of academic freedom, research integrity and scientific excellence. It promotes transparency, reproducibility, sharing and collaboration by opening up scientific knowledge, tools and processes.
+
+*Source: UNESCO Recommendation on Open Science (2021).*
+:::
+
+The Open Science movement pursues several interconnected aims:
+
+:::: {.grid .aims-grid}
+
+::: {.g-col-12 .g-col-md-4}
+::: {.card .h-100}
+::: {.card-body}
+
+<i class="bi bi-globe2 aims-icon"></i>
+
+#### Fundamental rights
+
+Promoting the freedom to seek and access information (Article 19) and everyone's right to participate in scientific advancement and share its benefits (Article 27.1 of the Universal Declaration of Human Rights).
+
+:::
+:::
+:::
+
+::: {.g-col-12 .g-col-md-4}
+::: {.card .h-100}
+::: {.card-body}
+
+<i class="bi bi-graph-up-arrow aims-icon"></i>
+
+#### Better research
+
+Making research more reliable, efficient and collaborative. Openly accessible tools, programmes and research outputs benefit researchers and society by facilitating collaboration and innovation.
+
+:::
+:::
+:::
+
+::: {.g-col-12 .g-col-md-4}
+::: {.card .h-100}
+::: {.card-body}
+
+<i class="bi bi-arrow-repeat aims-icon"></i>
+
+#### Reproducibility and replication
+
+Addressing challenges in reproducing scientific findings. Open Science practices make research methods, data and analyses more transparent and accessible.
+
+:::
+:::
+:::
+
+::::
+
+
+The Open Science movement encompasses multiple schools of thought. Find out more about the different schools of Open Science and the approach of the LMU Open Science Center in [Question 3](#sec-faq-lmu-approach).
+
+
+</div>
+</details>
+
+<details class="faq-item" markdown="1">
+<summary>
+  <span class="faq-number">02</span>
+  <span class="faq-question">Why should I care about Open Science?</span>
+</summary>
+
+<div class="faq-content">
+
+From a public and democratic school of thought, Open Science is relevant to everyone - whether you are in academia or not.
+
+### <i class="bi bi-people-fill"></i> **Public**
+
+- access knowledge you paid through your taxes
+- contribute to knowledge e.g. public science lab TUM
+
+From a pragmatic school of thought, Open Science is especially important for the process and quality of research.
+
+### <i class="bi bi-clipboard2-data-fill"></i> **Researchers**
+Open Science can increase and benefit the...
+
+- possibilities and efficiency of collaborations
+- productivity of your team
+- likelihood of obtaining grants
+- reuse of your research outputs and societal impact
+- inclusivity of Science
+
+### <i class="bi bi-mortarboard-fill"></i> **Students and early career researchers**
+For Students and early career researchers implementing Open Science practices have are useful for:
+- rigor and quality thanks to the detailed planning and documentation
+- efficiency, computational reproducibility, and error correction
+- employability within and outside academia
+
+### <i class="bi bi-award-fill"></i> **University**
+Open Science is…
+
+- The new standard for innovation and excellence expected by major funders (e.g. Deutsche Forschungsgesellschaft, Bundesministerium für Forschung, Technologie und Raumfahrt, Horizon Europe).
+- Implemented by leading universities (e.g. Oxford, Stanford, Harvard, California Berkeley, MIT, Imperial College London, ETH Zurich).
+
+
+And translates into…
+
+- The highest standard of responsible reproducible and reusable research methods.
+- Digital sovereignty and resilience to global challenges through open source workflows.
+- Transparency as foundation for trust and evidence-based societal debates.
+- Reliable scientific data as a critical foundation for responsible AI, digitalization, and societal translation.
+
+
+</div>
+</details>
+
+
+<details class="faq-item" markdown="1">
+<summary>
+  <span class="faq-number">03</span>
+  <span class="faq-question">What is the LMU Open Science Center’s approach to Open Science?</span>
+</summary>
+
+<div class="faq-content">
+
+*Our philosophy, principles, and understanding of open science.*
+
+Pathways to Open Science can take many forms. We provide education and training on Open Science practices to resolve barriers and help researchers at all career stages explore and implement open science practices. **But what exactly do we do and what does Open Science mean to us?**
+
+#### **What are we?**
+A research-led initiative dedicated to promoting, developing and evaluating Open Science practices.
+
+#### **What do we focus on?**
+Our work primarily follows the **Pragmatic School** of Open Science. This approach aims to make research:
+
+- more rigorous
+- more efficient
+- more citable 
+- collaborative and reusable
+- transparent and reproducible
+
+We focus on opening up the research process itself and sharing data, code, and workflows.
+
+::: {.callout-note collapse="true" title="Which other Open Science approaches do we connect with?"}
+
+While our primary focus is the **Pragmatic School**, our work also connects with other schools of thought:
+
+##### The Measurement School
+
+<i class="bi bi-search"></i> How can we develop alternative ways of evaluating scientific impact?
+
+Our members develop and test alternative metrics (altmetrics), open peer-review models, broader tracking and new ways to evaluate research rigor rather than just citation counts and journal impact factors.
+
+##### The Infrastructure School
+
+<i class="bi bi-search"></i> What tools, platforms, computing resources and collaboration networks make Open Science possible?
+
+We promote open source software to researchers while [teaching skills](https://www.osc.lmu.de/training/) that allow them to be more efficient and work collaboratively.
+
+Some areas of the Open Science movement are less central to our work but are still reflected in our events and training material:
+
+##### The Public School
+
+Focuses on making research accessible and understandable to non-scientists through citizen science, science communication, and broader public engagement.
+
+##### The Democratic School
+
+Emphasizes free, unrestricted access to knowledge for everyone, including open access publishing.
+
+:::
+
+#### **What does this look like in practice?**
+The Open Science practices we focus on include:
+
+- rigorous research design
+- computationally reproducible workflows
+- FAIR data sharing
+- responsible release of open-source code and other reusable research outputs.
+
+#### **What do our members research?**
+Members of the LMU Open Science Center empirically evaluate whether pragmatic practices such as preregistration, Registered Reports, open code, and large-scale replication collaborations actually improve the reliability and efficiency of scientific research. 
+
+We also explore metascientific questions: examining how research is conducted, communicated, verified, and incentivised. 
+
+</div>
+</details>
+
+
+<details class="faq-item" markdown="1">
+<summary>
+  <span class="faq-number">04</span>
+  <span class="faq-question">How does the LMU Open Science Center support change in research practices and culture?</span>
+</summary>
+
+<div class="faq-content">
+
+We follow Eleven strategies for making reproducible research and open science training the norm at research institutions proposed by [Kohrs et al.](https://doi.org/10.7554/eLife.89736) . 
+
+These strategies are grouped into three dimensions. Here is how they're implemented at the LMU:
+
+
+::: {.strategy-section}
+
+## 1. Research assessment criteria & program requirements
+
+::: {.strategy-grid}
+
+<details class="strategy-card">
+<summary>
+<span class="strategy-number">Strategy 2</span>
+<h3>Mandate Open Science in theses</h3>
+</summary>
+
+<div class="strategy-content">
+
+At the LMU Psychology Department, PhD students and supervisors agree early on a list of Open Science practices before the research begins. These commitments become part of the thesis submission, reinforcing reproducibility and transparency.
+
+A PhD or dissertation agreement provides an opportunity to establish Open Science practices from the beginning.
+
+The Department of Psychology provides a [template](https://www.lmu.de/psy/en/research/open-science-measures/) that could serve as an example for similar agreements across disciplines.
+
+</div>
+</details>
+
+<details class="strategy-card">
+<summary>
+<span class="strategy-number">Strategy 3</span>
+<h3>Include Open Science in researcher assessment</h3>
+</summary>
+
+<div class="strategy-content">
+
+Some LMU departments, including Psychology, ask applicants for professorships to describe their past and planned implementation of Open Science practices.
+
+The Open Science Center supports LMU faculties that want to introduce similar changes to their research assessment procedures and associates with the initiative [*Coalition for Advancing Research Assessment*](https://www.coara.org/).
+
+</div>
+</details>
+
+:::
+:::
+
+::: {.strategy-section .strategy-training}
+
+## 2. Offer Training
+
+::: {.strategy-grid}
+
+<details class="strategy-card">
+<summary>
+<span class="strategy-number">Strategy 1</span>
+<h3>Adapt the curriculum for Open Science training</h3>
+</summary>
+
+<div class="strategy-content">
+
+To ensure that students gain foundational skills early, undergraduate LMU Psychology students attend an empirical practice course covering Open Science topics.
+
+This fosters habits essential for future research careers and normalizes open research practices from the beginning.
+
+</div>
+</details>
+
+<details class="strategy-card">
+<summary>
+<span class="strategy-number">Strategy 4</span>
+<h3>Provide Open Science training</h3>
+</summary>
+
+<div class="strategy-content">
+
+We offer peer-to-peer workshops, lectures, and an annual summer school to teach transparent and reproducible research practices.
+
+Find information about our [events](https://www.osc.uni-muenchen.de/events/index.html).
+
+</div>
+</details>
+
+<details class="strategy-card">
+<summary>
+<span class="strategy-number">Strategy 5</span>
+<h3>Embed Open Science in other courses</h3>
+</summary>
+
+<div class="strategy-content">
+
+Teachers can integrate reproducible workflows, data management, and rigorous methodology into courses across disciplines without necessarily adding teaching hours.
+
+</div>
+</details>
+
+<details class="strategy-card">
+<summary>
+<span class="strategy-number">Strategy 6</span>
+<h3>Offer Hands-On Training</h3>
+</summary>
+
+<div class="strategy-content">
+
+We provide self-paced tutorials on computing skills via github.com/lmu-osc, for researchers to learn or teach reproducible practices.
+We also train instructors with [@thecarpentries.bsky.social](https://bsky.app/profile/thecarpentries.bsky.social) to offer live-coding workshops where students can follow along.
+
+</div>
+</details>
+
+<details class="strategy-card">
+<summary>
+<span class="strategy-number">Strategy 7</span>
+<h3>Conduct educational interventions for research groups</h3>
+</summary>
+
+<div class="strategy-content">
+
+We help research groups switch to open practices with self-paced tutorials, tailored resources, and by writing a lab handbook to onboard new members.
+This project is funded by 
+[@volkswagenstiftung.bsky.social](https://bsky.app/profile/volkswagenstiftung.bsky.social)
+[https://www.lmu.de/en/newsroom/news-overview/news/bringing-transparency-to-research-practice-28b91a8c.html](https://www.lmu.de/en/newsroom/news-overview/news/bringing-transparency-to-research-practice-28b91a8c.html)
+Bringing transparency to research practice
+
+The Volkswagen Foundation is funding two LMU Open Science Center (OSC) projects designed to firmly embed open practices within research.
+</div>
+</details>
+
+<details class="strategy-card">
+<summary>
+<span class="strategy-number">Strategy 8</span>
+<h3>Integrate replication studies into course</h3>
+</summary>
+
+<div class="strategy-content">
+
+ To ignite metascientific skills, students are asked to reproduce analyses from articles or conduct registered replications (e.g. contributing to  [CREP](https://www.crep-psych.org/)).
+
+</div>
+</details>
+
+:::
+:::
+
+::: {.strategy-section .strategy-training}
+
+## 3. Building communities
+
+::: {.strategy-grid}
+
+<details class="strategy-card">
+<summary>
+<span class="strategy-number">Strategy 9</span>
+<h3>Build Community-Learning opportunities</h3>
+</summary>
+
+<div class="strategy-content">
+
+At the LMU, [@lmu-osc.bsky.social](https://bsky.app/profile/lmu-osc.bsky.social)  fosters the exchange of ideas & critical reflection by organizing various meetups, e.g. the [@reproducibilitea.org](https://bsky.app/profile/reproducibilitea.org)  journal club, or the Hacky Hour. 
+
+We do community building activities, to foster exchange and support between researchers and establish consensus, as you can see in our [event list](https://www.osc.lmu.de/events/) and [Local Open Sciences Initiatives](https://www.osc.lmu.de/partners/local-os-initiatives.html). 
+
+</div>
+</details>
+
+<details class="strategy-card">
+<summary>
+<span class="strategy-number">Strategy 10</span>
+<h3>Create Resource Hubs</h3>
+</summary>
+
+<div class="strategy-content">
+
+[@lmu-osc.bsky.social](https://bsky.app/profile/lmu-osc.bsky.social)  is a network of 100+ members who contribute training resources, organize events, and who lobby within their respective committees in favor of open science.
+LMU Member? Become an advocate: [Join us! - Open Science Center - LMU Munich](https://www.osc.lmu.de/about/join-us.html)
+
+</div>
+</details>
+
+<details class="strategy-card">
+<summary>
+<span class="strategy-number">Strategy 11</span>
+<h3>Connect Open Science Initiatives</h3>
+</summary>
+
+<div class="strategy-content">
+
+[@lmu-osc.bsky.social](https://bsky.app/profile/lmu-osc.bsky.social) coordinates and connects internal initiatives, like the Open Science Initiative in Medicine, and external networks, such as  [@germanrepro.bsky.social](https://bsky.app/profile/germanrepro.bsky.social)
+
+</div>
+</details>
+
+:::
+:::
+
+### Error Culture
+We also promote norms around Reviewing and [Error Culture](https://doi.org/10.1098/rsos.242233). Here is what we take from it for our work:
+
+- Honest errors are an inherent aspect of Human behavior.
+- They can be perceived as questionable research practices or even misconduct so researchers may be reluctant to be open about their errors.
+- Our current hypothesis: Because academic work fundamentally relies on trust, attempts to conceal errors will erode this foundation. Instead, openness and transparency about errors will build trust and help establish lasting, collaborative networks.
+
+
+We hope to amplify the impact of all initiatives and foster collaborations!
+
+</div>
+</details>
+
+
+<details class="faq-item" markdown="1">
+<summary>
+  <span class="faq-number">05</span>
+  <span class="faq-question">What does the LMU Open Science Center offer?</span>
+</summary>
+
+<div class="faq-content">
+
+Find a collection of resources to facilitate Open Science Practices here:
+[Open Science Toolbox](https://osf.io/zjrhu/files/mwng8).
+
+Those are 10 Easy steps every researcher can take towards a more transparent and reproducible research practice.
+
+##### **Are there any local community building/networking opportunities?**
+
+::: {.details .faq-item summary="Are there any local community building/networking opportunities?" group="faq-billing"}
+The OSC offers a yearly [Summer school](https://lmu-osc.github.io/Open-Science-Summer-School-2026/), year-around [Events](https://www.osc.lmu.de/events/) and supports [Local Initiatives](https://www.osc.lmu.de/partners/local-os-initiatives.html). (See [Question 04](http://localhost:3543/about/faq.html#building-communities))
+:::
+
+#####  **I am new to Open Science, where do I start?**
+
+::: {.details .faq-item summary="I am new to Open Science, where do I start?" group="faq-billing"}
+We offer a Student Track in form of a [Train-the-Trainer Programme](https://lmu-osc.github.io/train-the-trainer-open-research/). Researchers and Student can learn specific skills with our [Self Learning Catalog](https://www.osc.lmu.de/training/self-learning.html) and our [Research Cycle Handbook](https://www.osc.lmu.de/training/research-cycle-handbook.html) supports early career researchers.
+:::
+
+##### **Where do I find support/guidelines to teach Open Science?**
+
+::: {.details .faq-item summary="Where do I find support to teach Open Science ?" group="faq-billing"}
+The OSC offers an [Educator Toolkit](https://www.osc.lmu.de/training/educator-toolkit.html), which includes [pedagogy trainings](https://lmu-osc.github.io/train-the-trainer-open-research/) and provides teaching materials for [novices](https://lmu-osc.github.io/teaching-material-for-novices/) and [researchers](https://www.osc.lmu.de/training/self-learning.html).
+:::
+
+
+</div>
+</details>
+
+
+<details class="faq-item" markdown="1">
+<summary>
+  <span class="faq-number">06</span>
+  <span class="faq-question">How can I contribute?</span>
+</summary>
+
+<div class="faq-content">
+
+You don't need to know everything about Open Science to get started!
+
+Generally, we follow a Train-the-Trainer approach: 
+    We provide materials for you to learn about Open Sciences practices and empower you to teach or to lead as an ambassador of Open Science.
+
+
+## **1. Join us!**
+
+::: {.strategy-grid}
+
+<details class="strategy-card">
+<summary>
+<span class="strategy-number">STEP 1</span>
+<h3>Implement and Advocate for Open Science Practices</h3>
+</summary>
+
+<div class="strategy-content">
+
+Whether you are in the early stages of your research career or you have your own lab:
+
+- Follow [Guidelines for Authors](https://www.opennessinitiative.org/guidelines-for-authors/)
+- Use and share our [Learning Materials](https://www.osc.lmu.de/training/)
+- Join us at our [events](https://www.osc.lmu.de/events/) and bring others with you to network and come up with new ideas!
+
+</div>
+</details>
+
+<details class="strategy-card">
+<summary>
+<span class="strategy-number">STEP 2</span>
+<h3>Become a Member or Fellow</h3>
+</summary>
+
+<div class="strategy-content">
+
+There are multiple ways to [get involved at the LMU Open Science Center](https://www.osc.lmu.de/about/join-us.html):
+
+- As PhD Candidate or Student you can become an OSC Fellow
+- As LMU PhD holder or researcher you can become an Individual Member
+- LMU departments and institutions can become Institutional Members.
+
+Please find more information on the respective webpage to [Join us](https://www.osc.lmu.de/about/join-us.html).
+
+</div>
+</details>
+
+:::
+
+## **2. Support us**
+
+::: {.strategy-grid}
+
+<details class="strategy-card">
+<summary>
+<span class="strategy-number">OPPORTUNITY</span>
+<h3>Co-Lead a Workshop</h3>
+</summary>
+
+<div class="strategy-content">
+
+If you are a Member of the OSC and have expertise in a specific Open Science practice or knowledge about a topic of discussion, you are invited to propose or co-lead events.
+
+</div>
+</details>
+
+<details class="strategy-card">
+<summary>
+<span class="strategy-number">OPPORTUNITY</span>
+<h3>Teaching</h3>
+</summary>
+
+<div class="strategy-content">
+
+Whether you teach a class or your research group:
+You can re-use all of our materials as they have a CC BY-SA 4.0 license.
+
+</div>
+</details>
+
+<details class="strategy-card">
+<summary>
+<span class="strategy-number">OPPORTUNITY</span>
+<h3>Co-Research</h3>
+</summary>
+
+<div class="strategy-content">
+
+Contribute to papers examining Open Science practices, by bringing in the perspectives of your field.
+
+....
+
+</div>
+</details>
+
+:::
+
+### **3. Other Possibilities**
+
+::: {.strategy-grid}
+
+<details class="strategy-card">
+<summary>
+<span class="strategy-number">OPPORTUNITY</span>
+<h3>Give Feedback</h3>
+</summary>
+
+<div class="strategy-content">
+
+You're always invited to give us feedback about our events, training materials or report bugs either by creating issues on [GitHub](https://www.osc.uni-muenchen.de/index.html) or by sending malika.ihle@lmu.de an E-mail.
+
+</div>
+</details>
+
+:::
