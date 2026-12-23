@@ -26,35 +26,54 @@ Open Science builds on the principles of academic freedom, research integrity an
 *Source: UNESCO Recommendation on Open Science (2021).*
 :::
 
-The Open Science movement pursues several interconnected aims, notably to:
+The Open Science movement pursues several interconnected aims:
 
-:::: {.grid}
-
-::: {.g-col-12 .g-col-md-4}
-::: {.card .h-100}
-#### <i class="bi bi-globe2"></i> **Fundamental rights**
-
-Promoting fundamental rights, particularly the freedom to seek and access information (Article 19) and the right to participate in scientific advancement and share its benefits (Article 27.1 of the Universal Declaration of Human Rights).
-:::
-:::
+:::: {.grid .aims-grid}
 
 ::: {.g-col-12 .g-col-md-4}
 ::: {.card .h-100}
-#### <i class="bi bi-graph-up-arrow"></i> **Making research more reliable, efficient and collaborative**
+::: {.card-body}
 
-Benefiting researchers and society by increasing the reliability and usefulness of scientific findings. Openly accessible tools, programmes and research outputs facilitate collaboration and innovation.
+<i class="bi bi-globe2 aims-icon"></i>
+
+#### Fundamental rights
+
+Promoting the freedom to seek and access information (Article 19) and everyone's right to participate in scientific advancement and share its benefits (Article 27.1 of the Universal Declaration of Human Rights).
+
+:::
 :::
 :::
 
 ::: {.g-col-12 .g-col-md-4}
 ::: {.card .h-100}
-#### <i class="bi bi-arrow-repeat"></i> **Addressing reproducibility and replication challenges**
+::: {.card-body}
 
-Large-scale replication projects in fields such as medicine, psychology and economics have highlighted challenges in reproducing scientific findings. Open Science practices offer ways to address these challenges by making research methods, data and analyses more transparent and accessible.
+<i class="bi bi-graph-up-arrow aims-icon"></i>
+
+#### Better research
+
+Making research more reliable, efficient and collaborative. Openly accessible tools, programmes and research outputs benefit researchers and society by facilitating collaboration and innovation.
+
+:::
+:::
+:::
+
+::: {.g-col-12 .g-col-md-4}
+::: {.card .h-100}
+::: {.card-body}
+
+<i class="bi bi-arrow-repeat aims-icon"></i>
+
+#### Reproducibility and replication
+
+Addressing challenges in reproducing scientific findings. Open Science practices make research methods, data and analyses more transparent and accessible.
+
+:::
 :::
 :::
 
 ::::
+
 
 The Open Science movement encompasses multiple schools of thought. Find out more about the different schools of Open Science and the approach of the LMU Open Science Center in [Question 3](#sec-faq-lmu-approach).
 
@@ -65,7 +84,7 @@ The Open Science movement encompasses multiple schools of thought. Find out more
 <details class="faq-item" markdown="1">
 <summary>
   <span class="faq-number">02</span>
-  <span class="faq-question">Why should you care about Open Science?</span>
+  <span class="faq-question">Why should I care about Open Science?</span>
 </summary>
 
 <div class="faq-content">
@@ -187,7 +206,7 @@ We also explore metascientific questions: examining how research is conducted, c
 <details class="faq-item" markdown="1">
 <summary>
   <span class="faq-number">04</span>
-  <span class="faq-question">How do we support change in research practices and culture?</span>
+  <span class="faq-question">How does the LMU Open Science Center support change in research practices and culture?</span>
 </summary>
 
 <div class="faq-content">
@@ -403,7 +422,7 @@ We hope to amplify the impact of all initiatives and foster collaborations!
 <details class="faq-item" markdown="1">
 <summary>
   <span class="faq-number">05</span>
-  <span class="faq-question">What do we offer?</span>
+  <span class="faq-question">What does the LMU Open Science Center offer?</span>
 </summary>
 
 <div class="faq-content">
@@ -413,7 +432,7 @@ Find a collection of resources to facilitate Open Science Practices here:
 
 Those are 10 Easy steps every researcher can take towards a more transparent and reproducible research practice.
 
-**Are there any local community building/networking opportunities?**
+##### **Are there any local community building/networking opportunities?**
 
 ::: {.details .faq-item summary="Are there any local community building/networking opportunities?" group="faq-billing"}
 The OSC offers a yearly [Summer school](https://lmu-osc.github.io/Open-Science-Summer-School-2026/), year-around [Events](https://www.osc.lmu.de/events/) and supports [Local Initiatives](https://www.osc.lmu.de/partners/local-os-initiatives.html). (See [Question 04](http://localhost:3543/about/faq.html#building-communities))
@@ -439,27 +458,122 @@ The OSC offers an [Educator Toolkit](https://www.osc.lmu.de/training/educator-to
 <details class="faq-item" markdown="1">
 <summary>
   <span class="faq-number">06</span>
-  <span class="faq-question">How can you contribute?</span>
+  <span class="faq-question">How can I contribute?</span>
 </summary>
 
 <div class="faq-content">
 
-## 1. Training
+You don't need to know everything about Opne Science to get started!
+
+Generally, we follow a Train-the-Trainer approach: 
+    We provide materials for you to learn about Open Sciences practices and empower you to teach or to lead as an ambassador of Open Science.
+
+
+## **1. Join us!**
 
 ::: {.strategy-grid}
 
 <details class="strategy-card">
 <summary>
-<span class="strategy-number">Opportunity</span>
+<span class="strategy-number">STEP 1</span>
+<h3>Implement and Advocate for Open Science Practices</h3>
+</summary>
+
+<div class="strategy-content">
+
+Whether you are in the early stages of your research career or you have your own lab:
+
+- Follow [Guidelines for Authors](https://www.opennessinitiative.org/guidelines-for-authors/)
+- Use and share our [Learning Materials](https://www.osc.lmu.de/training/)
+- Join us at our [events](https://www.osc.lmu.de/events/) and bring others with you to network and come up with new ideas!
+
+</div>
+</details>
+
+<details class="strategy-card">
+<summary>
+<span class="strategy-number">STEP 2</span>
+<h3>Become a Member or Fellow</h3>
+</summary>
+
+<div class="strategy-content">
+
+There are multiple ways to [get involved at the LMU Open Science Center](https://www.osc.lmu.de/about/join-us.html):
+
+- As PhD Candidate or Student you can become an OSC Fellow
+- As LMU PhD holder or researcher you can become an Individual Member
+- LMU departments and institutions can become Institutional Members.
+
+Please find more information on the respective webpage to [Join us](https://www.osc.lmu.de/about/join-us.html).
+
+</div>
+</details>
+
+:::
+
+## **2. Support us**
+
+::: {.strategy-grid}
+
+<details class="strategy-card">
+<summary>
+<span class="strategy-number">OPPORTUNITY</span>
 <h3>Co-Lead a Workshop</h3>
 </summary>
 
 <div class="strategy-content">
 
-TEXT
+If you are a Member of the OSC and have expertise in a specific Open Science practice or knowledge about a topic of discussion, you are invited to propose or co-lead events.
 
 </div>
 </details>
 
+<details class="strategy-card">
+<summary>
+<span class="strategy-number">OPPORTUNITY</span>
+<h3>Teaching</h3>
+</summary>
+
+<div class="strategy-content">
+
+Whether you teach a class or your research group:
+You can re-use all of our materials as they have a CC BY-SA 4.0 license.
+
 </div>
 </details>
+
+<details class="strategy-card">
+<summary>
+<span class="strategy-number">OPPORTUNITY</span>
+<h3>Co-Research</h3>
+</summary>
+
+<div class="strategy-content">
+
+Contribute to papers examining Open Science practices, by bringing in the perspectives of your field.
+
+....
+
+</div>
+</details>
+
+:::
+
+### **3. Other Possibilities**
+
+::: {.strategy-grid}
+
+<details class="strategy-card">
+<summary>
+<span class="strategy-number">OPPORTUNITY</span>
+<h3>Give Feedback</h3>
+</summary>
+
+<div class="strategy-content">
+
+You're always invited to give us feedback about our events, training materials or report bugs either by creating issues on [GitHub](https://www.osc.uni-muenchen.de/index.html) or by sending malika.ihle@lmu.de an E-mail.
+
+</div>
+</details>
+
+:::

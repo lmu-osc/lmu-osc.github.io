@@ -207,3 +207,50 @@
   }
 
 }
+
+
+/* Open Science aims cards */
+
+.aims-grid {
+  row-gap: 1.25rem;
+}
+
+.aims-grid .card {
+  border: 1px solid #dfe7e1;
+  border-radius: 12px;
+  background-color: #f8faf8;
+  box-shadow: none;
+  transition: transform 0.2s ease,
+              box-shadow 0.2s ease;
+}
+
+.aims-grid .card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 16px rgba(0,0,0,0.06);
+}
+
+.aims-grid .card-body {
+  padding: 1.75rem;
+}
+
+.aims-icon {
+  display: block;
+  font-size: 2rem;
+  color: #218c55;
+  margin-bottom: 1rem;
+}
+
+.aims-grid h4 {
+  font-size: 1.3rem;
+  line-height: 1.35;
+  color: #218c55;
+  margin-bottom: 1rem;
+  font-weight: 650;
+}
+
+.aims-grid p {
+  font-size: 1rem;
+  line-height: 1.65;
+  color: #414141;
+  margin-bottom: 0;
+}
